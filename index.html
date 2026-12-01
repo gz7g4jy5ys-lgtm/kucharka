@@ -142,6 +142,11 @@ function showPage() {
   r.postup.forEach(step => steps.append(element('li',step)));
   detail.append(ul,element('h2','Postup'),steps);
   if (r.poznamky) detail.append(element('h2','Poznámky'),element('p',r.poznamky,'note'));
+  if (r.zdroj) {
+    const source = element('a','Původní recept');
+    source.href = r.zdroj;
+    detail.append(source);
+  }
   title.focus({preventScroll:true});
   window.scrollTo(0,0);
 }
