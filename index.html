@@ -9,21 +9,22 @@
   color-scheme:light;
   --paper:#fffcfa; --ink:#362b29; --accent:#874e48; --rose:#e1c4ba;
   --blush:#f5eae6; --rule:#c5a79e;
-  font:100%/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  --serif:Baskerville,"Palatino Linotype",Georgia,serif;
+  font:100%/1.6 "Avenir Next",Avenir,"Helvetica Neue",sans-serif;
   color:var(--ink); background:var(--paper)
 }
 *{box-sizing:border-box}
 body{margin:0}
 main{width:min(100%,65rem);margin:auto;padding:clamp(1rem,5vw,4rem);overflow-wrap:anywhere}
-h1,h2,h3{font-family:Didot,"Bodoni 72",Georgia,serif;font-weight:400;line-height:1.12}
-h1{font-size:clamp(2.4rem,7vw,5.4rem);letter-spacing:-.045em;margin:0}
+h1,h2,h3{font-family:var(--serif);letter-spacing:.025em;font-weight:400;line-height:1.12}
+h1{font-size:clamp(2.4rem,7vw,5.4rem);letter-spacing:.005em;margin:0}
 h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:2rem 0 1rem}
 h3{font-size:1.55rem;margin:0 0 .45rem}
 p{margin:.5rem 0}
 .cover{border-top:1px solid var(--accent);padding:clamp(2rem,7vw,5rem) 0;text-align:center}
-.cover h1 em{color:var(--accent);font-weight:400}
+.cover h1 em{color:var(--accent);font-style:normal}
 .finder{background:var(--rose);display:flex;align-items:center;gap:2rem;padding:clamp(1rem,3vw,2rem)}
-.finder label{font-weight:600;white-space:nowrap}
+.finder label{font-size:.875rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;white-space:nowrap}
 .finder input{min-width:0;width:100%;min-height:3.25rem;font:inherit;color:var(--ink);background:var(--paper);border:1px solid #97736b;border-radius:.2rem;padding:.65rem .9rem}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 #home>h2{display:flex;align-items:center;gap:1rem}
@@ -34,7 +35,7 @@ a{color:var(--accent)}
 ul{list-style:none;padding:0}
 #results ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}
 .card,.back{display:block;min-height:3rem;padding:.75rem 0}
-.card{background:var(--blush);border-top:2px solid var(--rule);padding:1rem;font:1.45rem/1.35 Georgia,serif;text-decoration:none}
+.card{background:var(--blush);border-top:2px solid var(--rule);padding:1rem;font:400 1.5rem/1.25 var(--serif);letter-spacing:.035em;text-decoration:none}
 .card:hover,.card:focus-visible{text-decoration:underline}
 #detail{max-width:46rem;margin:auto}
 #detail header{border-bottom:1px solid var(--rule);padding:1.5rem 0}
@@ -43,7 +44,7 @@ ul{list-style:none;padding:0}
 .food input:checked+span{text-decoration:line-through;color:#746561}
 ol{padding-left:2rem}
 ol li{padding:.35rem 0 .65rem .4rem;font-size:1.1rem}
-ol li::marker{font-family:Georgia,serif;font-weight:bold;color:var(--accent)}
+ol li::marker{font-family:var(--serif);font-weight:bold;color:var(--accent)}
 .note{white-space:pre-line}
 [hidden]{display:none!important}
 @media(max-width:600px){
