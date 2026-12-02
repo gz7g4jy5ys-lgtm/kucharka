@@ -5001,82 +5001,92 @@ const recepty = [
     "doba": "příprava 30 minut · pečení 30 minut · vaření 2 hodiny",
     "suroviny": [
       {
-        "mnozstvi": "4",
+        "mnozstvi": "24",
         "jednotka": "",
-        "nazev": "mrkve"
+        "nazev": "mrkví"
       },
       {
-        "mnozstvi": "½",
+        "mnozstvi": "3",
         "jednotka": "",
         "nazev": "celeru"
       },
       {
-        "mnozstvi": "2",
+        "mnozstvi": "12",
         "jednotka": "",
         "nazev": "petržele"
       },
       {
-        "mnozstvi": "2",
+        "mnozstvi": "12",
         "jednotka": "",
         "nazev": "cibule"
       },
       {
-        "mnozstvi": "2",
+        "mnozstvi": "12",
         "jednotka": "",
         "nazev": "cibule šalotky"
       },
       {
-        "mnozstvi": "1",
+        "mnozstvi": "6",
         "jednotka": "",
-        "nazev": "menší paličku česneku"
+        "nazev": "menších paliček česneku"
       },
       {
-        "nazev": "kousek pórku"
+        "nazev": "pórku",
+        "mnozstvi": "6",
+        "jednotka": "kousků"
       },
       {
-        "nazev": "košťál brokolice"
+        "nazev": "brokolice",
+        "mnozstvi": "6",
+        "jednotka": "košťálů"
       },
       {
-        "nazev": "větvičku rozmarýnu"
+        "nazev": "rozmarýnu",
+        "mnozstvi": "6",
+        "jednotka": "větviček"
       },
       {
-        "nazev": "hrst petrželky"
+        "nazev": "petrželky",
+        "mnozstvi": "6",
+        "jednotka": "hrstí"
       },
       {
-        "nazev": "hrst bazalky"
+        "nazev": "bazalky",
+        "mnozstvi": "6",
+        "jednotka": "hrstí"
       },
       {
-        "mnozstvi": "10",
+        "mnozstvi": "60",
         "jednotka": "kuliček",
         "nazev": "pepře"
       },
       {
-        "mnozstvi": "5",
+        "mnozstvi": "30",
         "jednotka": "kuliček",
         "nazev": "nového koření"
       },
       {
-        "mnozstvi": "5",
+        "mnozstvi": "30",
         "jednotka": "",
         "nazev": "bobkových listů"
       },
       {
-        "mnozstvi": "2",
-        "jednotka": "lžičky",
+        "mnozstvi": "12",
+        "jednotka": "lžiček",
         "nazev": "soli"
       },
       {
-        "mnozstvi": "2",
+        "mnozstvi": "12",
         "jednotka": "l",
         "nazev": "vody"
       }
     ],
     "postup": [
-      "Mrkev, celer, petržel, cibuli, šalotku a česnek omyj, přepůl a peč na vyloženém plechu 30 minut při 200 °C.",
-      "Přendej do hrnce, přidej zbylé suroviny a vodu. Mírně vař nejméně hodinu, nejlépe dvě.",
-      "Přeceď. Vývar ulož do lednice nebo zamraz po porcích."
+      "Mrkev, celer, petržel, cibuli, šalotku a česnek omyj, přepůl a rozlož na vyložené plechy. Peč 30 minut při 200 °C.",
+      "Zeleninu přendej do dostatečně velkého hrnce nebo ji rozděl mezi dva hrnce. Přidej zbylé suroviny a celkem 12 l vody. Mírně vař nejméně hodinu, nejlépe dvě.",
+      "Vývar přeceď a změř. Pokud je ho víc než 6 l, odvař přebytek. Pokud je ho méně, dolij horkou vodou na 6 l. Ulož do lednice nebo zamraz po porcích."
     ],
-    "poznamky": "Množství nebo forma: 1 litr.\nZdroj: Marie Donajová (MaruškaVeg), jarní e-book, str. 120–121."
+    "poznamky": "Výtěžek: 6 l hotového vývaru. Dávka je přepočtená z 1 l v předloze.\nZdroj: Marie Donajová (MaruškaVeg), jarní e-book, str. 120–121."
   },
   {
     "id": "maruskaveg-sojaneza",
