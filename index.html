@@ -39,6 +39,8 @@ ul{list-style:none;padding:0}
 .card:hover,.card:focus-visible{text-decoration:underline}
 #detail{max-width:46rem;margin:auto}
 #detail header{border-bottom:1px solid var(--rule);padding:1.5rem 0}
+.ingredient-group{margin:1.35rem 0 .45rem}
+#detail .ingredient-group+ul{margin-top:0}
 .food{display:flex;align-items:center;gap:.85rem;min-height:3.3rem;padding:.6rem 0;border-bottom:1px solid var(--rule);cursor:pointer;font-size:1.1rem}
 .food input{flex:none;width:1.45rem;height:1.45rem;accent-color:var(--accent)}
 .food input:checked+span{text-decoration:line-through;color:#746561}
@@ -83,7 +85,10 @@ function fold(value) {
 }
 function listRecipes() {
   results.replaceChildren();
-  const matches = recepty.filter(r => [r.nazev,...r.suroviny.map(s => s.nazev)].some(v => fold(v).includes(fold(query.value))));
+  const phrase = fold(query.value);
+  const matches = recepty.filter(recipe =>
+    [recipe.nazev, ...recipe.suroviny.map(surovina => surovina.nazev)].some(value => fold(value).includes(phrase))
+  ).sort((first, second) => first.nazev.localeCompare(second.nazev, 'cs'));
   if (!matches.length) {
     const box = element('div',null,'empty');
     box.append(element('h3',recepty.length ? 'Žádný recept nenalezen' : 'Místo pro první recept'),
@@ -124,10 +129,17 @@ function showPage() {
   if (r.porce) header.append(element('p','Počet porcí: ' + r.porce));
   if (r.doba) header.append(element('p','Doba přípravy: ' + r.doba));
   detail.append(back,header,element('h2','Suroviny'));
-  const ul = element('ul');
+  let skupina;
+  let seznam;
   const checked = checkedByRecipe.get(r.id) || new Set();
   checkedByRecipe.set(r.id,checked);
   r.suroviny.forEach((s,i) => {
+    if (!seznam || s.skupina !== skupina) {
+      skupina = s.skupina;
+      if (skupina) detail.append(element('h3',skupina,'ingredient-group'));
+      seznam = element('ul');
+      detail.append(seznam);
+    }
     const li = element('li');
     const label = element('label',null,'food');
     const box = element('input');
@@ -136,11 +148,11 @@ function showPage() {
     box.onchange = () => box.checked ? checked.add(i) : checked.delete(i);
     label.append(box,element('span',[s.mnozstvi,s.jednotka,s.nazev].filter(v => v != null && v !== '').join(' ')));
     li.append(label);
-    ul.append(li);
+    seznam.append(li);
   });
   const steps = element('ol');
   r.postup.forEach(step => steps.append(element('li',step)));
-  detail.append(ul,element('h2','Postup'),steps);
+  detail.append(element('h2','Postup'),steps);
   if (r.poznamky) detail.append(element('h2','Poznámky'),element('p',r.poznamky,'note'));
   if (r.zdroj) {
     const source = element('a','Původní recept');
