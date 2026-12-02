@@ -27,6 +27,15 @@ p{margin:.5rem 0}
 .finder label{font-size:.875rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600;white-space:nowrap}
 .finder input{min-width:0;width:100%;min-height:3.25rem;font:inherit;color:var(--ink);background:var(--paper);border:1px solid #97736b;border-radius:.2rem;padding:.65rem .9rem}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.categories{margin-top:1.75rem}
+.categories h2{margin:0 0 .65rem}
+.category-buttons{display:flex;flex-wrap:wrap;gap:.45rem}
+.category-buttons button{
+  min-height:2.75rem;padding:.4rem .8rem;border:1px solid var(--rule);
+  border-radius:.25rem;background:var(--paper);color:var(--ink);font:inherit;
+  text-align:left;cursor:pointer
+}
+.category-buttons button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
 #home>h2{display:flex;align-items:center;gap:1rem}
 #home>h2::after{content:"";flex:1;height:1px;background:var(--rule)}
 .empty,.note{background:var(--blush);padding:clamp(1.2rem,3vw,2rem)}
@@ -61,7 +70,11 @@ ol li::marker{font-family:var(--serif);font-weight:bold;color:var(--accent)}
 <label for="q">Najít recept</label>
 <input id="q" type="search" placeholder="Název nebo surovina" enterkeyhint="search">
 </div>
-<h2>Moje recepty</h2>
+<section class="categories" aria-labelledby="categories-title">
+<h2 id="categories-title">Kategorie</h2>
+<div class="category-buttons" id="category-buttons"></div>
+</section>
+<h2 id="result-heading">Moje recepty</h2>
 <div id="results" aria-live="polite"></div>
 </section>
 <article id="detail" hidden></article>
@@ -72,6 +85,21 @@ const home = document.querySelector('#home');
 const detail = document.querySelector('#detail');
 const query = document.querySelector('#q');
 const results = document.querySelector('#results');
+const resultHeading = document.querySelector('#result-heading');
+const categoryButtons = document.querySelector('#category-buttons');
+const categories = new Map([
+  ['', 'Všechny recepty'],
+  ['polevky', 'Polévky'],
+  ['hlavni-jidla', 'Hlavní jídla'],
+  ['salaty-a-prilohy', 'Saláty a přílohy'],
+  ['pomazanky-a-pesta', 'Pomazánky a pesta'],
+  ['omacky', 'Omáčky a dipy'],
+  ['pecivo', 'Pečivo'],
+  ['snidane', 'Snídaně'],
+  ['dezerty', 'Dezerty'],
+  ['zaklady', 'Domácí základy']
+]);
+let activeCategory = '';
 const checkedByRecipe = new Map();
 let lastRecipe;
 function element(tag, value, className) {
@@ -83,16 +111,31 @@ function element(tag, value, className) {
 function fold(value) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
 }
+for (const [id, label] of categories) {
+  const button = element('button', label);
+  button.type = 'button';
+  button.setAttribute('aria-pressed', String(id === activeCategory));
+  button.addEventListener('click', () => {
+    categoryButtons.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
+    activeCategory = id;
+    button.setAttribute('aria-pressed', 'true');
+    listRecipes();
+  });
+  categoryButtons.append(button);
+}
+
 function listRecipes() {
   results.replaceChildren();
+  resultHeading.textContent = activeCategory ? categories.get(activeCategory) : 'Moje recepty';
   const phrase = fold(query.value);
   const matches = recepty.filter(recipe =>
+    (!activeCategory || recipe.kategorie === activeCategory) &&
     [recipe.nazev, ...recipe.suroviny.map(surovina => surovina.nazev)].some(value => fold(value).includes(phrase))
   ).sort((first, second) => first.nazev.localeCompare(second.nazev, 'cs'));
   if (!matches.length) {
     const box = element('div',null,'empty');
     box.append(element('h3',recepty.length ? 'Žádný recept nenalezen' : 'Místo pro první recept'),
-      element('p',recepty.length ? 'Zkus jiný název nebo surovinu.' : 'Pošli mi do chatu text nebo fotku receptu. Tady ho pak najdeš při vaření.'));
+      element('p',recepty.length ? 'Zkus jiný název, surovinu nebo kategorii.' : 'Pošli mi do chatu text nebo fotku receptu. Tady ho pak najdeš při vaření.'));
     results.append(box);
     return;
   }

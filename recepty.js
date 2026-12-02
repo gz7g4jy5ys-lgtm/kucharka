@@ -1,6 +1,7 @@
 const recepty = [
   {
     id: 'kvaskovy-bochnik',
+    kategorie: 'pecivo',
     nazev: 'Kváskový bochník',
     doba: '20 minut bez kynutí a pečení',
     suroviny: [
@@ -23,6 +24,7 @@ const recepty = [
   },
   {
     id: 'krem-ze-zeleneho-hrasku',
+    kategorie: 'polevky',
     nazev: 'Krém ze zeleného hrášku',
     doba: '30 minut',
     suroviny: [
@@ -44,6 +46,7 @@ const recepty = [
   },
   {
     "id": "veganske-lasagne",
+    "kategorie": "hlavni-jidla",
     "nazev": "Veganské lasagne s čočkou",
     "porce": 6,
     "doba": "90 minut",
@@ -140,6 +143,7 @@ const recepty = [
   },
   {
     "id": "burger-z-cizrny-a-fazoli",
+    "kategorie": "hlavni-jidla",
     "nazev": "Burger z cizrny a fazolí",
     "porce": 6,
     "doba": "do 30 minut",
@@ -223,6 +227,7 @@ const recepty = [
   },
   {
     "id": "dhal-s-ryzi",
+    "kategorie": "hlavni-jidla",
     "nazev": "Indický čočkový dhál s rýží",
     "porce": 3,
     "doba": "25 minut",
@@ -308,6 +313,7 @@ const recepty = [
   },
   {
     "id": "alfredo-z-fazoli",
+    "kategorie": "omacky",
     "nazev": "Omáčka Alfredo z bílých fazolí",
     "porce": 2,
     "doba": "20 minut + namáčení předem",
@@ -378,6 +384,7 @@ const recepty = [
   },
   {
     "id": "houbove-rizoto",
+    "kategorie": "hlavni-jidla",
     "nazev": "Houbové rizoto s hráškem a tempehem",
     "porce": 1,
     "suroviny": [
@@ -416,6 +423,7 @@ const recepty = [
   },
   {
     "id": "celerova-polevka",
+    "kategorie": "polevky",
     "nazev": "Celerová polévka s bramborami",
     "doba": "35 minut",
     "suroviny": [
@@ -498,6 +506,7 @@ const recepty = [
   },
   {
     "id": "polevka-z-cervenych-fazoli",
+    "kategorie": "polevky",
     "nazev": "Fazolová polévka z červených fazolí",
     "porce": 4,
     "doba": "38 minut",
@@ -566,6 +575,7 @@ const recepty = [
   },
   {
     "id": "dhal-se-spenatem",
+    "kategorie": "hlavni-jidla",
     "nazev": "Dhál z červené čočky se špenátem",
     "porce": 8,
     "doba": "30 minut",
@@ -658,6 +668,7 @@ const recepty = [
   },
   {
     "id": "dhal-s-rajcaty",
+    "kategorie": "hlavni-jidla",
     "nazev": "Indický dhal z červené čočky s rajčaty",
     "porce": 4,
     "doba": "35 minut (10 minut příprava, 25 minut vaření)",
@@ -725,6 +736,7 @@ const recepty = [
   },
   {
     "id": "noky-se-spenatem",
+    "kategorie": "hlavni-jidla",
     "nazev": "Veganské noky se špenátem a tofu",
     "doba": "16–30 minut",
     "suroviny": [
@@ -775,6 +787,7 @@ const recepty = [
   },
   {
     "id": "bazalkove-pesto",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Bazalkové pesto",
     "suroviny": [
       {
@@ -813,6 +826,7 @@ const recepty = [
   },
   {
     "id": "robi-se-spenatem",
+    "kategorie": "hlavni-jidla",
     "nazev": "Robi se špenátem a bramborovým knedlíkem",
     "suroviny": [
       {
@@ -874,6 +888,7 @@ const recepty = [
   },
   {
     "id": "sojove-vypecky",
+    "kategorie": "hlavni-jidla",
     "nazev": "Sójové výpečky se špenátem a bramborovým knedlíkem",
     "suroviny": [
       {
@@ -945,6 +960,7 @@ const recepty = [
   },
   {
     "id": "cockovy-salat",
+    "kategorie": "salaty-a-prilohy",
     "nazev": "Čočkový salát s kukuřízkem",
     "porce": 4,
     "doba": "30 minut",
@@ -1011,6 +1027,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-risotto-s-medvedim-cesnekem",
+    "kategorie": "hlavni-jidla",
     "nazev": "Risotto s medvědím česnekem",
     "porce": "4",
     "doba": "příprava 15 minut · vaření 40 minut",
@@ -1106,6 +1123,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-mac-and-cheese",
+    "kategorie": "hlavni-jidla",
     "nazev": "Mac and cheese",
     "porce": "4",
     "doba": "příprava 10 minut · vaření 15 minut",
@@ -1194,6 +1212,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-pohankovo-cockova-sekana",
+    "kategorie": "hlavni-jidla",
     "nazev": "Pohankovo-čočková sekaná",
     "doba": "příprava 30 minut · pečení 40 minut",
     "suroviny": [
@@ -1285,6 +1304,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-testoviny-s-chrestem",
+    "kategorie": "hlavni-jidla",
     "nazev": "Těstoviny s chřestem",
     "porce": "2",
     "doba": "příprava 10 minut · vaření 10 minut",
@@ -1367,6 +1387,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-spenatove-livance",
+    "kategorie": "hlavni-jidla",
     "nazev": "Špenátové lívance",
     "porce": "2",
     "doba": "příprava 10 minut · opékání 20 minut",
@@ -1450,6 +1471,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-zampionova-omacka",
+    "kategorie": "omacky",
     "nazev": "Žampiónová omáčka",
     "porce": "2",
     "doba": "příprava 20 minut · vaření 20 minut",
@@ -1541,6 +1563,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-zapecene-brambory",
+    "kategorie": "hlavni-jidla",
     "nazev": "Zapečené brambory",
     "porce": "4",
     "doba": "příprava 30 minut · pečení 40 minut",
@@ -1627,6 +1650,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-sisky-s-makem",
+    "kategorie": "hlavni-jidla",
     "nazev": "Šišky s mákem",
     "porce": "2",
     "doba": "příprava 20 minut · vaření 5 minut",
@@ -1705,6 +1729,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-slane-palacinky",
+    "kategorie": "hlavni-jidla",
     "nazev": "Slané palačinky",
     "porce": "2",
     "doba": "příprava 20 minut · smažení 20 minut",
@@ -1811,6 +1836,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-rukolove-pesto",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Rukolové pesto",
     "porce": "4",
     "doba": "20 minut",
@@ -1878,6 +1904,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-zeleninova-bowl",
+    "kategorie": "salaty-a-prilohy",
     "nazev": "Zeleninová bowl",
     "porce": "2",
     "doba": "30 minut",
@@ -1955,6 +1982,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-zeleninove-zavitky",
+    "kategorie": "salaty-a-prilohy",
     "nazev": "Zeleninové závitky",
     "porce": "4",
     "doba": "1 hodina",
@@ -2073,6 +2101,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-kung-pao-se-seitanem-a-ryzi",
+    "kategorie": "hlavni-jidla",
     "nazev": "Kung Pao se seitanem a rýží",
     "porce": "2",
     "doba": "příprava 20 minut · vaření 20 minut",
@@ -2154,6 +2183,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-pecene-brambory-s-chrestem",
+    "kategorie": "salaty-a-prilohy",
     "nazev": "Pečené brambory s chřestem",
     "porce": "2",
     "doba": "příprava 20 minut · pečení 30 minut",
@@ -2210,6 +2240,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-pohankovy-salat",
+    "kategorie": "salaty-a-prilohy",
     "nazev": "Pohankový salát",
     "porce": "2",
     "doba": "příprava 20 minut",
@@ -2273,6 +2304,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-cizrnove-omeletky",
+    "kategorie": "snidane",
     "nazev": "Cizrnové omeletky",
     "porce": "2",
     "doba": "příprava 20 minut",
@@ -2357,6 +2389,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-chrestovy-krem",
+    "kategorie": "polevky",
     "nazev": "Chřestový krém",
     "porce": "4",
     "doba": "příprava 10 minut · vaření 20 minut",
@@ -2429,6 +2462,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-quinotto",
+    "kategorie": "hlavni-jidla",
     "nazev": "Quinotto",
     "porce": "4",
     "doba": "příprava 10 minut · vaření 25 minut",
@@ -2519,6 +2553,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-cokoladova-pena",
+    "kategorie": "dezerty",
     "nazev": "Čokoládová pěna",
     "doba": "příprava 30 minut · chlazení 2 hodiny",
     "suroviny": [
@@ -2567,6 +2602,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-palacinkovy-oreo-dort",
+    "kategorie": "dezerty",
     "nazev": "Palačinkový Oreo dort",
     "doba": "příprava 10 minut · smažení 30 minut · chlazení 2 hodiny",
     "suroviny": [
@@ -2626,6 +2662,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-krehky-kolac-s-rebarborou",
+    "kategorie": "dezerty",
     "nazev": "Křehký koláč s rebarborou",
     "doba": "příprava 30 minut · pečení 40 minut",
     "suroviny": [
@@ -2728,6 +2765,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-koblihy-s-pudinkem",
+    "kategorie": "dezerty",
     "nazev": "Koblihy s pudinkem",
     "doba": "příprava 30 minut · kynutí 2 hodiny · smažení 20 minut",
     "suroviny": [
@@ -2825,6 +2863,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-nugatovy-dort",
+    "kategorie": "dezerty",
     "nazev": "Nugátový dort",
     "doba": "příprava 30 minut · tuhnutí 3 hodiny",
     "suroviny": [
@@ -2894,6 +2933,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-ovocny-crumble",
+    "kategorie": "dezerty",
     "nazev": "Ovocný crumble",
     "porce": "4",
     "doba": "příprava 20 minut · pečení 30 minut",
@@ -2984,6 +3024,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-susenky-s-cokoladou",
+    "kategorie": "dezerty",
     "nazev": "Sušenky s čokoládou",
     "doba": "příprava 15 minut · pečení 15 minut",
     "suroviny": [
@@ -3034,6 +3075,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-mrkvove-satecky",
+    "kategorie": "dezerty",
     "nazev": "Mrkvové šátečky",
     "doba": "příprava 20 minut · chlazení 30 minut · pečení 30 minut",
     "suroviny": [
@@ -3089,6 +3131,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-pecena-kase-s-jahodami",
+    "kategorie": "snidane",
     "nazev": "Pečená kaše s jahodami",
     "porce": "4",
     "doba": "příprava 20 minut · pečení 40 minut",
@@ -3161,6 +3204,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-strouhany-kolac",
+    "kategorie": "dezerty",
     "nazev": "Strouhaný koláč",
     "doba": "příprava 1 hodina · pečení 40 minut",
     "suroviny": [
@@ -3253,6 +3297,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-krtkuv-dort",
+    "kategorie": "dezerty",
     "nazev": "Krtkův dort",
     "doba": "příprava 20 minut · pečení 25 minut · tuhnutí 3 hodiny",
     "suroviny": [
@@ -3343,6 +3388,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-orechove-tycinky",
+    "kategorie": "dezerty",
     "nazev": "Ořechové tyčinky",
     "doba": "příprava 15 minut · pečení 40 minut",
     "suroviny": [
@@ -3388,6 +3434,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-jahodovy-tapiokovy-pudink",
+    "kategorie": "dezerty",
     "nazev": "Jahodový tapiokový pudink",
     "doba": "namáčení 2 hodiny · vaření 20 minut",
     "suroviny": [
@@ -3444,6 +3491,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-mrkvovy-dort",
+    "kategorie": "dezerty",
     "nazev": "Mrkvový dort",
     "doba": "příprava 30 minut · pečení 45 minut · chlazení 2 hodiny",
     "suroviny": [
@@ -3580,6 +3628,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-trhanec-s-brusinkami",
+    "kategorie": "dezerty",
     "nazev": "Trhanec s brusinkami",
     "porce": "2",
     "doba": "příprava 10 minut · opékání 10 minut",
@@ -3654,6 +3703,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-pistaciovy-zajicek",
+    "kategorie": "dezerty",
     "nazev": "Pistáciový zajíček",
     "doba": "příprava 20 minut · pečení 50 minut",
     "suroviny": [
@@ -3726,6 +3776,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-donuty-s-orechy",
+    "kategorie": "dezerty",
     "nazev": "Donuty s ořechy",
     "doba": "příprava 15 minut · pečení 15 minut · zdobení 15 minut",
     "suroviny": [
@@ -3799,6 +3850,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-kvaskovy-chleb-maruskaveg",
+    "kategorie": "pecivo",
     "nazev": "Kváskový chléb MaruškaVeg",
     "doba": "příprava 10 hodin · kynutí 24 hodin · pečení 30 minut",
     "suroviny": [
@@ -3865,6 +3917,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-kroucene-tycinky",
+    "kategorie": "pecivo",
     "nazev": "Kroucené tyčinky",
     "doba": "příprava 20 minut · kynutí 2 hodiny · pečení 13 minut",
     "suroviny": [
@@ -3931,6 +3984,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-spenatovy-zavin",
+    "kategorie": "hlavni-jidla",
     "nazev": "Špenátový závin",
     "doba": "příprava 20 minut · pečení 30 minut",
     "suroviny": [
@@ -4007,6 +4061,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-uzliky-s-pestem",
+    "kategorie": "pecivo",
     "nazev": "Uzlíky s pestem",
     "doba": "příprava 30 minut · kynutí 90 minut · dokončení 20 minut",
     "suroviny": [
@@ -4088,6 +4143,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-housky",
+    "kategorie": "pecivo",
     "nazev": "Housky",
     "doba": "příprava 20 minut · kynutí 1 hodina · pečení 15 minut",
     "suroviny": [
@@ -4154,6 +4210,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-hraskovy-hummus",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Hráškový hummus",
     "porce": "4",
     "doba": "příprava 20 minut · vaření 10 minut",
@@ -4222,6 +4279,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-cizrnova-pomazanka",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Cizrnová pomazánka",
     "porce": "4",
     "doba": "20 minut",
@@ -4315,6 +4373,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-redkvickova-pomazanka",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Ředkvičková pomazánka",
     "porce": "4",
     "doba": "příprava 15 minut",
@@ -4372,6 +4431,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-tofu-pomazanky-na-tri-zpusoby",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Tofu pomazánky na tři způsoby",
     "porce": "2",
     "doba": "pečení řepy 1,5 hodiny · příprava 30 minut",
@@ -4500,6 +4560,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-granola-s-malinami",
+    "kategorie": "snidane",
     "nazev": "Granola s malinami",
     "doba": "příprava 15 minut · pečení 25 minut",
     "suroviny": [
@@ -4579,6 +4640,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-cokoladova-pomazanka",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Čokoládová pomazánka",
     "doba": "příprava 15 minut",
     "suroviny": [
@@ -4617,6 +4679,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-jarni-kolac",
+    "kategorie": "hlavni-jidla",
     "nazev": "Jarní koláč",
     "doba": "příprava 20 minut · pečení 30 minut",
     "suroviny": [
@@ -4694,6 +4757,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-medvidci",
+    "kategorie": "dezerty",
     "nazev": "Medvídci",
     "doba": "příprava 20 minut · pečení 30 minut",
     "suroviny": [
@@ -4755,6 +4819,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-minilivanecky",
+    "kategorie": "snidane",
     "nazev": "Minilívanečky",
     "porce": "4",
     "doba": "příprava 15 minut · smažení 20 minut",
@@ -4834,6 +4899,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-kliceni-seminek-a-lustenin",
+    "kategorie": "zaklady",
     "nazev": "Klíčení semínek a luštěnin",
     "doba": "3–6 dní podle druhu",
     "suroviny": [
@@ -4860,6 +4926,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-rostlinna-mleka",
+    "kategorie": "zaklady",
     "nazev": "Rostlinná mléka",
     "doba": "namáčení · 10 minut",
     "suroviny": [
@@ -4910,6 +4977,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-orechova-masla",
+    "kategorie": "pomazanky-a-pesta",
     "nazev": "Ořechová másla",
     "doba": "10 minut",
     "suroviny": [
@@ -4928,6 +4996,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-zeleninovy-vyvar",
+    "kategorie": "zaklady",
     "nazev": "Zeleninový vývar",
     "doba": "příprava 30 minut · pečení 30 minut · vaření 2 hodiny",
     "suroviny": [
@@ -5011,6 +5080,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-sojaneza",
+    "kategorie": "omacky",
     "nazev": "Sojanéza",
     "doba": "5 minut",
     "suroviny": [
@@ -5052,6 +5122,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-seitan",
+    "kategorie": "zaklady",
     "nazev": "Seitan",
     "doba": "příprava 10 minut · vaření 40 minut",
     "suroviny": [
@@ -5094,6 +5165,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-kesu-smetana",
+    "kategorie": "zaklady",
     "nazev": "Kešu smetana",
     "doba": "namáčení 2 hodiny · příprava 5 minut",
     "suroviny": [
@@ -5118,6 +5190,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-vanilkovy-extrakt",
+    "kategorie": "zaklady",
     "nazev": "Vanilkový extrakt",
     "doba": "příprava 5 minut · louhování 1-2 měsíce",
     "suroviny": [
@@ -5140,6 +5213,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-pampeliskovy-med",
+    "kategorie": "zaklady",
     "nazev": "Pampeliškový med",
     "doba": "sběr 1 hodina · první vaření 15 minut · louhování přes noc · druhý den vaření 2 hodiny",
     "suroviny": [
@@ -5179,6 +5253,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-rawmezan",
+    "kategorie": "zaklady",
     "nazev": "Rawmezán",
     "doba": "15 minut",
     "suroviny": [
@@ -5214,6 +5289,7 @@ const recepty = [
   },
   {
     "id": "maruskaveg-tofu-tvaroh",
+    "kategorie": "zaklady",
     "nazev": "Tofu tvaroh",
     "doba": "namáčení 2 hodiny · příprava 15 minut",
     "suroviny": [
