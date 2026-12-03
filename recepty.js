@@ -5270,5 +5270,82 @@ const recepty = [
       "Přendej do uzavíratelné dózy a uchovávej v lednici."
     ],
     "poznamky": "Množství nebo forma: 1 velká sklenice.\nLze ochutit kakaem, vanilkou nebo skořicí.\nZdroj: Marie Donajová (MaruškaVeg), jarní e-book, str. 134–135."
+  },
+  {
+    "id": "kung-pao-s-ryzovymi-nudlemi",
+    "kategorie": "hlavni-jidla",
+    "nazev": "Veganské kung pao se zeleninou a rýžovými nudlemi",
+    "porce": "4",
+    "doba": "30 minut",
+    "suroviny": [
+      {
+        "mnozstvi": "2",
+        "jednotka": "balíčky",
+        "nazev": "seitanu nebo pevného tofu"
+      },
+      {
+        "mnozstvi": "2",
+        "jednotka": "lžíce",
+        "nazev": "plnotučné hořčice"
+      },
+      {
+        "mnozstvi": "2",
+        "jednotka": "lžíce",
+        "nazev": "sójové omáčky"
+      },
+      {
+        "mnozstvi": "2",
+        "jednotka": "lžíce",
+        "nazev": "javorového sirupu"
+      },
+      {
+        "mnozstvi": "3",
+        "jednotka": "lžíce",
+        "nazev": "oleje"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "hrst",
+        "nazev": "arašídů"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "mrkve"
+      },
+      {
+        "mnozstvi": "8",
+        "jednotka": "ks",
+        "nazev": "ředkviček"
+      },
+      {
+        "mnozstvi": "½",
+        "jednotka": "ks",
+        "nazev": "žluté papriky"
+      },
+      {
+        "mnozstvi": "2",
+        "jednotka": "lžíce",
+        "nazev": "arašídového másla"
+      },
+      {
+        "mnozstvi": "160",
+        "jednotka": "g",
+        "nazev": "rýžových nudlí"
+      },
+      {
+        "nazev": "Cibulka podle chuti"
+      },
+      {
+        "nazev": "Voda podle potřeby"
+      }
+    ],
+    "postup": [
+      "Seitan nebo tofu nakrájejte na proužky. Promíchejte s olejem, hořčicí, sójovou omáčkou a javorovým sirupem a nechte odležet. Mezitím nakrájejte zeleninu a připravte rýžové nudle podle návodu na obalu.",
+      "Na oleji krátce opékejte cibulku a arašídy. Jakmile cibulka začne zlátnout, přidejte mrkev a marinované proužky. Po chvíli přisypte papriku a ředkvičky a opékejte jen pár minut, aby zůstaly křupavé.",
+      "Vmíchejte arašídové máslo a podle potřeby přilijte trochu vody. Podávejte s rýžovými nudlemi."
+    ],
+    "poznamky": "Podle receptu MaruškaVeg. Rýže je nahrazena stejným množstvím rýžových nudlí. Cibulka je ve zdroji zmíněná v postupu bez uvedeného množství.",
+    "zdroj": "https://restaurants.tgthr.cz/2023/10/veganske-kung-pao-se-zeleninou-a-ryzi/"
   }
 ];
