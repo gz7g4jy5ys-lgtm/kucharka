@@ -5,13 +5,13 @@ const recepty = [
     nazev: 'Kváskový bochník',
     doba: '20 minut bez kynutí a pečení',
     suroviny: [
-      { mnozstvi: '1', jednotka: 'lžíce', nazev: 'žitného kvásku (na rozkvas)' },
-      { mnozstvi: '250', jednotka: 'g', nazev: 'jemně mleté žitné celozrnné mouky PROBIO (na rozkvas)' },
-      { mnozstvi: '250', jednotka: 'ml', nazev: 'odstáté vlažné vody (na rozkvas)' },
-      { mnozstvi: '550', jednotka: 'g', nazev: 'jemně mleté pšeničné celozrnné mouky PROBIO (na těsto)' },
-      { mnozstvi: '300', jednotka: 'ml', nazev: 'odstáté vody (na těsto)' },
-      { mnozstvi: '20', jednotka: 'g', nazev: 'mořské soli (na těsto)' },
-      { mnozstvi: '7', jednotka: 'g', nazev: 'kmínu (na těsto)' }
+      { mnozstvi: '1', jednotka: 'lžíce', nazev: 'žitného kvásku', skupina: 'Rozkvas' },
+      { mnozstvi: '250', jednotka: 'g', nazev: 'jemně mleté žitné celozrnné mouky PROBIO', skupina: 'Rozkvas' },
+      { mnozstvi: '250', jednotka: 'ml', nazev: 'odstáté vlažné vody', skupina: 'Rozkvas' },
+      { mnozstvi: '550', jednotka: 'g', nazev: 'jemně mleté pšeničné celozrnné mouky PROBIO', skupina: 'Těsto' },
+      { mnozstvi: '300', jednotka: 'ml', nazev: 'odstáté vody', skupina: 'Těsto' },
+      { mnozstvi: '20', jednotka: 'g', nazev: 'mořské soli', skupina: 'Těsto' },
+      { mnozstvi: '7', jednotka: 'g', nazev: 'kmínu', skupina: 'Těsto' }
     ],
     postup: [
       'Večer smíchejte kvásek s žitnou moukou a vlažnou vodou. Mísu přikryjte talířem nebo poklicí a nechte rozkvas pracovat 12 hodin. Druhý den odeberte lžíci do skleničky a uložte ji do lednice na příští pečení.',
@@ -3847,73 +3847,6 @@ const recepty = [
       "Donuty namoč do čokolády rozpuštěné ve vodní lázni, posyp ořechy a nech ztuhnout v lednici."
     ],
     "poznamky": "Množství nebo forma: 12 ks.\nZdroj: Marie Donajová (MaruškaVeg), jarní e-book, str. 78–79."
-  },
-  {
-    "id": "maruskaveg-kvaskovy-chleb-maruskaveg",
-    "kategorie": "pecivo",
-    "nazev": "Kváskový chléb MaruškaVeg",
-    "doba": "příprava 10 hodin · kynutí 24 hodin · pečení 30 minut",
-    "suroviny": [
-      {
-        "mnozstvi": "15",
-        "jednotka": "g",
-        "nazev": "žitného kvásku",
-        "skupina": "rozkvas"
-      },
-      {
-        "mnozstvi": "50",
-        "jednotka": "g",
-        "nazev": "vody",
-        "skupina": "rozkvas"
-      },
-      {
-        "mnozstvi": "50",
-        "jednotka": "g",
-        "nazev": "žitné celozrnné mouky",
-        "skupina": "rozkvas"
-      },
-      {
-        "mnozstvi": "300",
-        "jednotka": "g",
-        "nazev": "hladké pšeničné mouky",
-        "skupina": "těsto"
-      },
-      {
-        "mnozstvi": "300",
-        "jednotka": "g",
-        "nazev": "hladké špaldové mouky",
-        "skupina": "těsto"
-      },
-      {
-        "mnozstvi": "1",
-        "jednotka": "lžíce",
-        "nazev": "mletého kmínu",
-        "skupina": "těsto"
-      },
-      {
-        "mnozstvi": "350",
-        "jednotka": "ml",
-        "nazev": "vody",
-        "skupina": "těsto"
-      },
-      {
-        "mnozstvi": "15",
-        "jednotka": "g",
-        "nazev": "soli",
-        "skupina": "těsto"
-      },
-      {
-        "nazev": "kukuřičný škrob nebo mouka na vysypání ošatky"
-      }
-    ],
-    "postup": [
-      "Smíchej 15 g kvásku s 50 g vody a 50 g žitné mouky v čisté sklenici alespoň 300 ml. Zlehka přikryj a vyznač hladinu. Počkej, až rozkvas zdvojnásobí objem a vršek je ještě vypouklý. Na lince to trvá zhruba 8–10 hodin. Lze také začít na lince 2–3 hodiny a pokračovat v lednici až asi 24 hodin. Lžičku odlož do čisté skleničky na další pečení.",
-      "Obě hladké mouky propracuj jen s vodou pokojové teploty, zakryj a nech stát alespoň 30 minut. Zapracuj rozkvas, nech 15 minut odležet, potom zapracuj sůl a kmín.",
-      "Do malé skleničky dej lžíci těsta a vyznač jeho hladinu. V míse alespoň pětkrát přelož těsto navlhčenýma rukama, každých 30–40 minut. Pak obojí přesuň do lednice a počkej, až vzorek zdvojnásobí objem. V chladu lze těsto ještě třikrát přeložit.",
-      "Na pomoučené ploše předtvaruj bochník a nech 15 minut nezakrytý. Roztáhni, přelož pravý a levý spodní roh přes sebe, zaroluj od úzkého konce a spoj šev. Dej do ošatky vysypané kukuřičným škrobem. Zakryj a kynutí dokonči v lednici (orientačně 10 hodin při 7 °C) nebo na lince (2–4 hodiny).",
-      "Troubu a zakrývací nádobu předehřej na 250 °C a pokračuj v nahřívání dalších 10 minut. Studený chléb vyklop na pečicí papír, nařízni a přesuň do nádoby. Přikryté peč 15 minut, poté troubu krátce vyvětrej, sniž na 210 °C a peč dalších 15 minut. Nech vychladnout na mřížce."
-    ],
-    "poznamky": "Množství nebo forma: 1 střední bochník.\nČasy kynutí jsou orientační. Při méně častém pečení autorka přikrmuje kvásek obden 20 g žitné mouky a 20 g vody. Chléb uchovávej v čisté utěrce v chlebníku. Zdroj str. 82–85.\nZdroj: Marie Donajová (MaruškaVeg), jarní e-book, str. 82–85."
   },
   {
     "id": "maruskaveg-kroucene-tycinky",
